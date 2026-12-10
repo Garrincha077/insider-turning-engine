@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import time
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from typing import Any, Protocol
 
@@ -16,6 +16,24 @@ from insider_turning_engine.ingestion.sec.historical import _write_json
 class CheckpointStore(Protocol):
     def latest(self, day: date) -> dict[str, Any] | None: ...
     def persist(self, checkpoint: dict[str, Any]) -> dict[str, str]: ...
+
+
+def directory_tail_status(
+    days: tuple[date, ...], *, start: date, end: date,
+) -> dict[str, Any]:
+    """Describe what is listed, without equating a missing index with a closure."""
+    latest = max(days, default=None)
+    first = start if latest is None else latest + timedelta(days=1)
+    unlisted = [
+        candidate.isoformat()
+        for offset in range((end - first).days + 1)
+        if (candidate := first + timedelta(days=offset)).weekday() < 5
+    ]
+    return {
+        "latestListedMasterDay": latest.isoformat() if latest else None,
+        "unlistedTrailingWeekdays": unlisted,
+        "directoryTailStatus": "UNCONFIRMED" if unlisted else "NO_UNLISTED_WEEKDAY_TAIL",
+    }
 
 
 def acquire_range(
@@ -50,6 +68,9 @@ def acquire_range(
         _write_json(report_path, report)
         return report
     report["discoveredDays"] = [day.isoformat() for day in days]
+    report.update(directory_tail_status(days, start=start, end=end))
+    if report["unlistedTrailingWeekdays"]:
+        report["issues"].append("SEC_DAILY_INDEX_TAIL_UNCONFIRMED")
     if not days:
         report["issues"].append("NO_PUBLISHED_INDEX_IN_REQUESTED_RANGE")
     attempted_days = 0

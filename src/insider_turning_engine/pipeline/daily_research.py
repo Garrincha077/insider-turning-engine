@@ -302,9 +302,18 @@ def main() -> None:
     with_source = SECDailyIndexSource(user_agent, cache_dir=args.work / "sec-cache")
     try:
         # Only current days are acquired here. Older gaps belong to resumable backfill.
-        acquire_range(with_source, store, start=end - timedelta(days=6), end=end,
-                      root=args.work / "acquisition", newest_first=True,
-                      max_filings=2500, per_day_seconds=600)
+        acquisition = acquire_range(
+            with_source, store, start=end - timedelta(days=6), end=end,
+            root=args.work / "acquisition", newest_first=True,
+            max_filings=2500, per_day_seconds=600,
+        )
+        print(
+            "SEC_INDEX_DISCOVERY: "
+            f"{acquisition.get('directoryTailStatus', 'DISCOVERY_FAILED')}, "
+            f"latest listed={acquisition.get('latestListedMasterDay')}, "
+            f"unlisted trailing weekdays={acquisition.get('unlistedTrailingWeekdays', [])}",
+            flush=True,
+        )
         days = discover_research_days(with_source, end=end)
     finally:
         with_source.close()
