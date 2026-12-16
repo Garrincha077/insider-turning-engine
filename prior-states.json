@@ -84,7 +84,6 @@
       "MISSING_CLUSTER",
       "MISSING_CONVICTION",
       "MISSING_COST_BASIS_RECLAIM",
-      "MISSING_NET_BUYING_ABSENCE_SALES",
       "MISSING_OPPORTUNISTIC",
       "STALE_DATA_HOLD"
     ],
@@ -247,15 +246,14 @@
     "state": "FALLING"
   },
   "0000007789": {
+    "changed_at": null,
+    "established": true,
+    "failed_evaluations": 0,
     "issuer_cik": "0000007789",
+    "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
-      "MISSING_CLUSTER",
-      "MISSING_CONVICTION",
-      "MISSING_COST_BASIS_RECLAIM",
-      "MISSING_NET_BUYING_ABSENCE_SALES",
-      "MISSING_OPPORTUNISTIC",
-      "STALE_DATA_HOLD"
+      "STATE_HELD"
     ],
     "state": "FALLING"
   },
@@ -2699,14 +2697,14 @@
     "state": "FALLING"
   },
   "0000097216": {
+    "changed_at": null,
+    "established": true,
+    "failed_evaluations": 0,
     "issuer_cik": "0000097216",
+    "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
-      "MISSING_CLUSTER",
-      "MISSING_CONVICTION",
-      "MISSING_COST_BASIS_RECLAIM",
-      "MISSING_OPPORTUNISTIC",
-      "STALE_DATA_HOLD"
+      "STATE_HELD"
     ],
     "state": "FALLING"
   },
@@ -3392,7 +3390,6 @@
       "MISSING_CLUSTER",
       "MISSING_CONVICTION",
       "MISSING_COST_BASIS_RECLAIM",
-      "MISSING_NET_BUYING_ABSENCE_SALES",
       "MISSING_OPPORTUNISTIC",
       "STALE_DATA_HOLD"
     ],
@@ -3952,15 +3949,14 @@
     "state": "FALLING"
   },
   "0000712534": {
+    "changed_at": null,
+    "established": true,
+    "failed_evaluations": 0,
     "issuer_cik": "0000712534",
+    "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
-      "MISSING_CLUSTER",
-      "MISSING_CONVICTION",
-      "MISSING_COST_BASIS_RECLAIM",
-      "MISSING_NET_BUYING_ABSENCE_SALES",
-      "MISSING_OPPORTUNISTIC",
-      "STALE_DATA_HOLD"
+      "NEW_52W_LOW_RESET"
     ],
     "state": "FALLING"
   },
@@ -4100,10 +4096,11 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000717806",
-    "last_evaluated_session": "2026-12-11",
+    "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
-      "STALE_DATA_HOLD"
+      "FALLING_PREDICATE_NOT_MET",
+      "NO_TRACKED_STATE_PROMOTION"
     ],
     "state": "FALLING"
   },
@@ -4137,10 +4134,10 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000719402",
-    "last_evaluated_session": "2026-12-11",
+    "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
-      "STALE_DATA_HOLD"
+      "STATE_HELD"
     ],
     "state": "FALLING"
   },
@@ -4338,18 +4335,13 @@
   },
   "0000725363": {
     "changed_at": null,
-    "established": false,
+    "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000725363",
-    "last_evaluated_session": "2026-09-18",
+    "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
-      "MISSING_CLUSTER",
-      "MISSING_CONVICTION",
-      "MISSING_COST_BASIS_RECLAIM",
-      "MISSING_NET_BUYING_ABSENCE_SALES",
-      "MISSING_OPPORTUNISTIC",
-      "STALE_DATA_HOLD"
+      "STATE_HELD"
     ],
     "state": "FALLING"
   },
@@ -4569,12 +4561,15 @@
     "state": "FALLING"
   },
   "0000740806": {
+    "changed_at": null,
+    "established": false,
+    "failed_evaluations": 0,
     "issuer_cik": "0000740806",
+    "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
-      "MISSING_MANSFIELD_MARKET",
-      "MISSING_MANSFIELD_SECTOR",
-      "STALE_DATA_HOLD"
+      "FALLING_PREDICATE_NOT_MET",
+      "NO_TRACKED_STATE_PROMOTION"
     ],
     "state": "FALLING"
   },
@@ -4976,6 +4971,18 @@
     ],
     "state": "INSIDER_ACCUMULATION"
   },
+  "0000766829": {
+    "issuer_cik": "0000766829",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "MISSING_CLUSTER",
+      "MISSING_CONVICTION",
+      "MISSING_COST_BASIS_RECLAIM",
+      "MISSING_OPPORTUNISTIC",
+      "STALE_DATA_HOLD"
+    ],
+    "state": "FALLING"
+  },
   "0000768899": {
     "issuer_cik": "0000768899",
     "previous_state": "FALLING",
@@ -5359,15 +5366,25 @@
     "state": "FALLING"
   },
   "0000796505": {
+    "changed_at": null,
+    "established": true,
+    "failed_evaluations": 0,
     "issuer_cik": "0000796505",
+    "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
-      "MISSING_CLUSTER",
-      "MISSING_CONVICTION",
-      "MISSING_COST_BASIS_RECLAIM",
-      "MISSING_NET_BUYING_ABSENCE_SALES",
-      "MISSING_OPPORTUNISTIC",
-      "STALE_DATA_HOLD"
+      "NEW_52W_LOW_RESET"
+    ],
+    "state": "FALLING"
+  },
+  "0000796534": {
+    "established": true,
+    "failed_evaluations": 0,
+    "issuer_cik": "0000796534",
+    "last_evaluated_session": "2026-12-15",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "STATE_HELD"
     ],
     "state": "FALLING"
   },
@@ -5422,6 +5439,15 @@
     ],
     "state": "FALLING"
   },
+  "0000798528": {
+    "issuer_cik": "0000798528",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "MISSING_PIT_TICKER_OR_MARKET_CONTEXT",
+      "STALE_DATA_HOLD"
+    ],
+    "state": "FALLING"
+  },
   "0000799233": {
     "issuer_cik": "0000799233",
     "previous_state": "FALLING",
@@ -5454,6 +5480,17 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000800457",
+    "last_evaluated_session": "2026-12-15",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "STATE_HELD"
+    ],
+    "state": "FALLING"
+  },
+  "0000803164": {
+    "established": true,
+    "failed_evaluations": 0,
+    "issuer_cik": "0000803164",
     "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
@@ -5813,10 +5850,10 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000826154",
-    "last_evaluated_session": "2026-12-11",
+    "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
-      "STALE_DATA_HOLD"
+      "STATE_HELD"
     ],
     "state": "FALLING"
   },
@@ -6854,14 +6891,14 @@
     "state": "FALLING"
   },
   "0000883237": {
+    "changed_at": null,
+    "established": true,
+    "failed_evaluations": 0,
     "issuer_cik": "0000883237",
+    "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
-      "MISSING_CLUSTER",
-      "MISSING_CONVICTION",
-      "MISSING_COST_BASIS_RECLAIM",
-      "MISSING_OPPORTUNISTIC",
-      "STALE_DATA_HOLD"
+      "NEW_52W_LOW_RESET"
     ],
     "state": "FALLING"
   },
@@ -7503,14 +7540,15 @@
     "state": "FALLING"
   },
   "0000900075": {
+    "changed_at": null,
+    "established": false,
+    "failed_evaluations": 0,
     "issuer_cik": "0000900075",
+    "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
-      "MISSING_CLUSTER",
-      "MISSING_CONVICTION",
-      "MISSING_COST_BASIS_RECLAIM",
-      "MISSING_OPPORTUNISTIC",
-      "STALE_DATA_HOLD"
+      "FALLING_PREDICATE_NOT_MET",
+      "NO_TRACKED_STATE_PROMOTION"
     ],
     "state": "FALLING"
   },
@@ -7868,13 +7906,25 @@
     "state": "FALLING"
   },
   "0000915779": {
-    "changed_at": null,
+    "changed_at": "2026-12-16T18:51:58.972112+00:00",
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000915779",
-    "last_evaluated_session": "2026-11-27",
+    "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
+      "PROMOTED_TO_INSIDER_ACCUMULATION"
+    ],
+    "state": "INSIDER_ACCUMULATION"
+  },
+  "0000915913": {
+    "issuer_cik": "0000915913",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "MISSING_CLUSTER",
+      "MISSING_CONVICTION",
+      "MISSING_COST_BASIS_RECLAIM",
+      "MISSING_OPPORTUNISTIC",
       "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
@@ -8074,15 +8124,28 @@
     ],
     "state": "FALLING"
   },
-  "0000924805": {
-    "issuer_cik": "0000924805",
+  "0000924719": {
+    "established": false,
+    "failed_evaluations": 0,
+    "issuer_cik": "0000924719",
+    "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
-      "MISSING_CLUSTER",
-      "MISSING_CONVICTION",
-      "MISSING_COST_BASIS_RECLAIM",
-      "MISSING_OPPORTUNISTIC",
-      "STALE_DATA_HOLD"
+      "FALLING_PREDICATE_NOT_MET",
+      "NO_TRACKED_STATE_PROMOTION"
+    ],
+    "state": "FALLING"
+  },
+  "0000924805": {
+    "changed_at": null,
+    "established": false,
+    "failed_evaluations": 0,
+    "issuer_cik": "0000924805",
+    "last_evaluated_session": "2026-12-15",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "FALLING_PREDICATE_NOT_MET",
+      "NO_TRACKED_STATE_PROMOTION"
     ],
     "state": "FALLING"
   },
@@ -9617,6 +9680,17 @@
     ],
     "state": "FALLING"
   },
+  "0001042729": {
+    "established": true,
+    "failed_evaluations": 0,
+    "issuer_cik": "0001042729",
+    "last_evaluated_session": "2026-12-15",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "STATE_HELD"
+    ],
+    "state": "FALLING"
+  },
   "0001042893": {
     "issuer_cik": "0001042893",
     "previous_state": "FALLING",
@@ -9673,6 +9747,18 @@
       "STALE_DATA_HOLD"
     ],
     "state": "BASE_FORMING"
+  },
+  "0001043961": {
+    "established": false,
+    "failed_evaluations": 0,
+    "issuer_cik": "0001043961",
+    "last_evaluated_session": "2026-12-15",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "FALLING_PREDICATE_NOT_MET",
+      "NO_TRACKED_STATE_PROMOTION"
+    ],
+    "state": "FALLING"
   },
   "0001044777": {
     "issuer_cik": "0001044777",
@@ -10708,6 +10794,15 @@
     ],
     "state": "FALLING"
   },
+  "0001092796": {
+    "issuer_cik": "0001092796",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "MISSING_PIT_TICKER_OR_MARKET_CONTEXT",
+      "STALE_DATA_HOLD"
+    ],
+    "state": "FALLING"
+  },
   "0001093557": {
     "issuer_cik": "0001093557",
     "previous_state": "FALLING",
@@ -10725,10 +10820,10 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001093672",
-    "last_evaluated_session": "2026-12-11",
+    "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
-      "STALE_DATA_HOLD"
+      "STATE_HELD"
     ],
     "state": "FALLING"
   },
@@ -11065,14 +11160,14 @@
     "state": "FALLING"
   },
   "0001113809": {
+    "changed_at": null,
+    "established": true,
+    "failed_evaluations": 0,
     "issuer_cik": "0001113809",
+    "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
-      "MISSING_CLUSTER",
-      "MISSING_CONVICTION",
-      "MISSING_COST_BASIS_RECLAIM",
-      "MISSING_OPPORTUNISTIC",
-      "STALE_DATA_HOLD"
+      "STATE_HELD"
     ],
     "state": "FALLING"
   },
@@ -11671,10 +11766,10 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001161728",
-    "last_evaluated_session": "2026-10-09",
+    "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
-      "STALE_DATA_HOLD"
+      "STATE_HELD"
     ],
     "state": "FALLING"
   },
@@ -12002,11 +12097,14 @@
     "state": "FALLING"
   },
   "0001196298": {
+    "changed_at": null,
+    "established": true,
+    "failed_evaluations": 0,
     "issuer_cik": "0001196298",
+    "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
-      "MISSING_PIT_TICKER_OR_MARKET_CONTEXT",
-      "STALE_DATA_HOLD"
+      "STATE_HELD"
     ],
     "state": "FALLING"
   },
@@ -12049,6 +12147,17 @@
     "reason_codes": [
       "MISSING_PIT_TICKER_OR_MARKET_CONTEXT",
       "STALE_DATA_HOLD"
+    ],
+    "state": "FALLING"
+  },
+  "0001212545": {
+    "established": true,
+    "failed_evaluations": 0,
+    "issuer_cik": "0001212545",
+    "last_evaluated_session": "2026-12-15",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "NEW_52W_LOW_RESET"
     ],
     "state": "FALLING"
   },
@@ -12277,6 +12386,16 @@
       "MISSING_CONVICTION",
       "MISSING_COST_BASIS_RECLAIM",
       "MISSING_OPPORTUNISTIC",
+      "STALE_DATA_HOLD"
+    ],
+    "state": "FALLING"
+  },
+  "0001263364": {
+    "issuer_cik": "0001263364",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "MISSING_MANSFIELD_MARKET",
+      "MISSING_MANSFIELD_SECTOR",
       "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
@@ -12677,6 +12796,15 @@
     ],
     "state": "FALLING"
   },
+  "0001290900": {
+    "issuer_cik": "0001290900",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "MISSING_PIT_TICKER_OR_MARKET_CONTEXT",
+      "STALE_DATA_HOLD"
+    ],
+    "state": "FALLING"
+  },
   "0001294133": {
     "issuer_cik": "0001294133",
     "previous_state": "FALLING",
@@ -12794,18 +12922,14 @@
     "state": "FALLING"
   },
   "0001306830": {
-    "established": false,
+    "changed_at": null,
+    "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001306830",
-    "last_evaluated_session": "2026-09-11",
+    "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
-      "MISSING_CLUSTER",
-      "MISSING_CONVICTION",
-      "MISSING_COST_BASIS_RECLAIM",
-      "MISSING_NET_BUYING_ABSENCE_SALES",
-      "MISSING_OPPORTUNISTIC",
-      "STALE_DATA_HOLD"
+      "NEW_52W_LOW_RESET"
     ],
     "state": "FALLING"
   },
@@ -13070,7 +13194,6 @@
       "MISSING_CLUSTER",
       "MISSING_CONVICTION",
       "MISSING_COST_BASIS_RECLAIM",
-      "MISSING_NET_BUYING_ABSENCE_SALES",
       "MISSING_OPPORTUNISTIC",
       "STALE_DATA_HOLD"
     ],
@@ -13721,6 +13844,18 @@
     "reason_codes": [
       "MISSING_PIT_TICKER_OR_MARKET_CONTEXT",
       "STALE_DATA_HOLD"
+    ],
+    "state": "FALLING"
+  },
+  "0001364250": {
+    "established": false,
+    "failed_evaluations": 0,
+    "issuer_cik": "0001364250",
+    "last_evaluated_session": "2026-12-15",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "FALLING_PREDICATE_NOT_MET",
+      "NO_TRACKED_STATE_PROMOTION"
     ],
     "state": "FALLING"
   },
@@ -14740,10 +14875,10 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001431567",
-    "last_evaluated_session": "2026-12-11",
+    "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
-      "STALE_DATA_HOLD"
+      "STATE_HELD"
     ],
     "state": "FALLING"
   },
@@ -15521,7 +15656,10 @@
     "issuer_cik": "0001479681",
     "previous_state": "FALLING",
     "reason_codes": [
-      "MISSING_PIT_TICKER_OR_MARKET_CONTEXT",
+      "MISSING_CLUSTER",
+      "MISSING_CONVICTION",
+      "MISSING_COST_BASIS_RECLAIM",
+      "MISSING_OPPORTUNISTIC",
       "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
@@ -15741,7 +15879,7 @@
     "last_evaluated_session": "2026-12-15",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
-      "STATE_HELD"
+      "STALE_DATA_HOLD"
     ],
     "state": "INSIDER_ACCUMULATION"
   },
@@ -16347,14 +16485,14 @@
     "state": "INSIDER_ACCUMULATION"
   },
   "0001520358": {
+    "changed_at": null,
+    "established": true,
+    "failed_evaluations": 0,
     "issuer_cik": "0001520358",
+    "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
-      "MISSING_CLUSTER",
-      "MISSING_CONVICTION",
-      "MISSING_COST_BASIS_RECLAIM",
-      "MISSING_OPPORTUNISTIC",
-      "STALE_DATA_HOLD"
+      "STATE_HELD"
     ],
     "state": "FALLING"
   },
@@ -16866,14 +17004,14 @@
     "state": "FALLING"
   },
   "0001539638": {
+    "changed_at": null,
+    "established": true,
+    "failed_evaluations": 0,
     "issuer_cik": "0001539638",
+    "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
-      "MISSING_CLUSTER",
-      "MISSING_CONVICTION",
-      "MISSING_COST_BASIS_RECLAIM",
-      "MISSING_OPPORTUNISTIC",
-      "STALE_DATA_HOLD"
+      "NEW_52W_LOW_RESET"
     ],
     "state": "FALLING"
   },
@@ -16907,8 +17045,6 @@
       "MISSING_CLUSTER",
       "MISSING_CONVICTION",
       "MISSING_COST_BASIS_RECLAIM",
-      "MISSING_MANSFIELD_MARKET",
-      "MISSING_MANSFIELD_SECTOR",
       "MISSING_OPPORTUNISTIC",
       "MISSING_VOLUME",
       "STALE_DATA_HOLD"
@@ -17509,6 +17645,17 @@
     ],
     "state": "FALLING"
   },
+  "0001577670": {
+    "established": true,
+    "failed_evaluations": 0,
+    "issuer_cik": "0001577670",
+    "last_evaluated_session": "2026-12-15",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "STATE_HELD"
+    ],
+    "state": "FALLING"
+  },
   "0001579091": {
     "issuer_cik": "0001579091",
     "previous_state": "FALLING",
@@ -18027,6 +18174,18 @@
     "previous_state": "FALLING",
     "reason_codes": [
       "MISSING_PIT_TICKER_OR_MARKET_CONTEXT",
+      "STALE_DATA_HOLD"
+    ],
+    "state": "FALLING"
+  },
+  "0001600641": {
+    "issuer_cik": "0001600641",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "MISSING_CLUSTER",
+      "MISSING_CONVICTION",
+      "MISSING_COST_BASIS_RECLAIM",
+      "MISSING_OPPORTUNISTIC",
       "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
@@ -18841,6 +19000,18 @@
     "previous_state": "FALLING",
     "reason_codes": [
       "MISSING_PIT_TICKER_OR_MARKET_CONTEXT",
+      "STALE_DATA_HOLD"
+    ],
+    "state": "FALLING"
+  },
+  "0001639300": {
+    "issuer_cik": "0001639300",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "MISSING_CLUSTER",
+      "MISSING_CONVICTION",
+      "MISSING_COST_BASIS_RECLAIM",
+      "MISSING_OPPORTUNISTIC",
       "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
@@ -19979,15 +20150,14 @@
     "state": "FALLING"
   },
   "0001691421": {
+    "changed_at": null,
+    "established": true,
+    "failed_evaluations": 0,
     "issuer_cik": "0001691421",
+    "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
-      "MISSING_CLUSTER",
-      "MISSING_CONVICTION",
-      "MISSING_COST_BASIS_RECLAIM",
-      "MISSING_NET_BUYING_ABSENCE_SALES",
-      "MISSING_OPPORTUNISTIC",
-      "STALE_DATA_HOLD"
+      "STATE_HELD"
     ],
     "state": "FALLING"
   },
@@ -20146,15 +20316,14 @@
     "state": "FALLING"
   },
   "0001699039": {
+    "changed_at": null,
+    "established": true,
+    "failed_evaluations": 0,
     "issuer_cik": "0001699039",
+    "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
-      "MISSING_CLUSTER",
-      "MISSING_CONVICTION",
-      "MISSING_COST_BASIS_RECLAIM",
-      "MISSING_NET_BUYING_ABSENCE_SALES",
-      "MISSING_OPPORTUNISTIC",
-      "STALE_DATA_HOLD"
+      "NEW_52W_LOW_RESET"
     ],
     "state": "FALLING"
   },
@@ -20329,8 +20498,6 @@
       "MISSING_CLUSTER",
       "MISSING_CONVICTION",
       "MISSING_COST_BASIS_RECLAIM",
-      "MISSING_MANSFIELD_MARKET",
-      "MISSING_MANSFIELD_SECTOR",
       "MISSING_OPPORTUNISTIC",
       "STALE_DATA_HOLD"
     ],
@@ -20631,6 +20798,17 @@
       "STATE_HELD"
     ],
     "state": "INSIDER_ACCUMULATION"
+  },
+  "0001719406": {
+    "established": true,
+    "failed_evaluations": 0,
+    "issuer_cik": "0001719406",
+    "last_evaluated_session": "2026-12-15",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "STATE_HELD"
+    ],
+    "state": "FALLING"
   },
   "0001720116": {
     "changed_at": null,
@@ -21308,7 +21486,6 @@
       "MISSING_CLUSTER",
       "MISSING_CONVICTION",
       "MISSING_COST_BASIS_RECLAIM",
-      "MISSING_NET_BUYING_ABSENCE_SALES",
       "MISSING_OPPORTUNISTIC",
       "STALE_DATA_HOLD"
     ],
@@ -23281,11 +23458,14 @@
     "state": "FALLING"
   },
   "0001829802": {
+    "changed_at": null,
+    "established": true,
+    "failed_evaluations": 0,
     "issuer_cik": "0001829802",
+    "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
-      "MISSING_CLUSTER",
-      "STALE_DATA_HOLD"
+      "NEW_52W_LOW_RESET"
     ],
     "state": "FALLING"
   },
@@ -23974,16 +24154,22 @@
     ],
     "state": "FALLING"
   },
+  "0001850270": {
+    "established": true,
+    "failed_evaluations": 0,
+    "issuer_cik": "0001850270",
+    "last_evaluated_session": "2026-12-15",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "PROMOTED_TO_INSIDER_ACCUMULATION"
+    ],
+    "state": "INSIDER_ACCUMULATION"
+  },
   "0001850351": {
     "issuer_cik": "0001850351",
     "previous_state": "FALLING",
     "reason_codes": [
-      "MISSING_CLUSTER",
-      "MISSING_CONVICTION",
-      "MISSING_COST_BASIS_RECLAIM",
-      "MISSING_MANSFIELD_MARKET",
-      "MISSING_MANSFIELD_SECTOR",
-      "MISSING_OPPORTUNISTIC",
+      "MISSING_PIT_TICKER_OR_MARKET_CONTEXT",
       "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
@@ -24248,6 +24434,15 @@
     ],
     "state": "FALLING"
   },
+  "0001857044": {
+    "issuer_cik": "0001857044",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "MISSING_PIT_TICKER_OR_MARKET_CONTEXT",
+      "STALE_DATA_HOLD"
+    ],
+    "state": "FALLING"
+  },
   "0001857853": {
     "issuer_cik": "0001857853",
     "previous_state": "FALLING",
@@ -24359,6 +24554,17 @@
       "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
+  },
+  "0001861657": {
+    "established": true,
+    "failed_evaluations": 0,
+    "issuer_cik": "0001861657",
+    "last_evaluated_session": "2026-12-15",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "PROMOTED_TO_INSIDER_ACCUMULATION"
+    ],
+    "state": "INSIDER_ACCUMULATION"
   },
   "0001862150": {
     "issuer_cik": "0001862150",
@@ -24840,6 +25046,15 @@
     ],
     "state": "FALLING"
   },
+  "0001894954": {
+    "issuer_cik": "0001894954",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "MISSING_PIT_TICKER_OR_MARKET_CONTEXT",
+      "STALE_DATA_HOLD"
+    ],
+    "state": "FALLING"
+  },
   "0001897762": {
     "issuer_cik": "0001897762",
     "previous_state": "FALLING",
@@ -24876,6 +25091,19 @@
       "MISSING_COST_BASIS_RECLAIM",
       "MISSING_NET_BUYING_ABSENCE_SALES",
       "MISSING_OPPORTUNISTIC",
+      "STALE_DATA_HOLD"
+    ],
+    "state": "FALLING"
+  },
+  "0001898795": {
+    "issuer_cik": "0001898795",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "MISSING_CLUSTER",
+      "MISSING_CONVICTION",
+      "MISSING_COST_BASIS_RECLAIM",
+      "MISSING_OPPORTUNISTIC",
+      "MISSING_VOLUME",
       "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
@@ -24936,6 +25164,16 @@
     "previous_state": "FALLING",
     "reason_codes": [
       "MISSING_PIT_TICKER_OR_MARKET_CONTEXT",
+      "STALE_DATA_HOLD"
+    ],
+    "state": "FALLING"
+  },
+  "0001903784": {
+    "issuer_cik": "0001903784",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "MISSING_MANSFIELD_MARKET",
+      "MISSING_MANSFIELD_SECTOR",
       "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
@@ -25383,8 +25621,7 @@
     "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
-      "FALLING_PREDICATE_NOT_MET",
-      "NO_TRACKED_STATE_PROMOTION"
+      "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
   },
@@ -25578,6 +25815,26 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001993400",
+    "last_evaluated_session": "2026-12-15",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "STATE_HELD"
+    ],
+    "state": "FALLING"
+  },
+  "0001995807": {
+    "issuer_cik": "0001995807",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "MISSING_PIT_TICKER_OR_MARKET_CONTEXT",
+      "STALE_DATA_HOLD"
+    ],
+    "state": "FALLING"
+  },
+  "0001996810": {
+    "established": true,
+    "failed_evaluations": 0,
+    "issuer_cik": "0001996810",
     "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
@@ -26459,17 +26716,15 @@
     "state": "FALLING"
   },
   "0002073153": {
+    "changed_at": null,
+    "established": false,
+    "failed_evaluations": 0,
     "issuer_cik": "0002073153",
+    "last_evaluated_session": "2026-12-15",
     "previous_state": "FALLING",
     "reason_codes": [
-      "MISSING_CLUSTER",
-      "MISSING_CONVICTION",
-      "MISSING_COST_BASIS_RECLAIM",
-      "MISSING_MANSFIELD_MARKET",
-      "MISSING_MANSFIELD_SECTOR",
-      "MISSING_NET_BUYING_ABSENCE_SALES",
-      "MISSING_OPPORTUNISTIC",
-      "STALE_DATA_HOLD"
+      "FALLING_PREDICATE_NOT_MET",
+      "NO_TRACKED_STATE_PROMOTION"
     ],
     "state": "FALLING"
   },
