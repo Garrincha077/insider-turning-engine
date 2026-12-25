@@ -156,7 +156,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000005981",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -250,7 +250,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000007789",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -545,7 +545,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000018926",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -667,7 +667,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000023194",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -762,7 +762,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000027367",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -1175,7 +1175,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000039311",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -1477,7 +1477,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000050493",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -1760,10 +1760,11 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000060714",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
-      "STATE_HELD"
+      "FALLING_PREDICATE_NOT_MET",
+      "NO_TRACKED_STATE_PROMOTION"
     ],
     "state": "FALLING"
   },
@@ -1827,7 +1828,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000063330",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -2174,7 +2175,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000075288",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -2229,7 +2230,7 @@
     "established": false,
     "failed_evaluations": 0,
     "issuer_cik": "0000076605",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -2320,7 +2321,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000079879",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -2602,8 +2603,8 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000093314",
-    "last_evaluated_session": "2026-12-23",
-    "previous_state": "INSIDER_ACCUMULATION",
+    "last_evaluated_session": "2026-12-24",
+    "previous_state": "FALLING",
     "reason_codes": [
       "NEW_52W_LOW_RESET"
     ],
@@ -2741,7 +2742,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000097216",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -2914,7 +2915,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000102037",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -2926,7 +2927,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000102109",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -3076,8 +3077,7 @@
     "last_evaluated_session": "2026-12-23",
     "previous_state": "FALLING",
     "reason_codes": [
-      "FALLING_PREDICATE_NOT_MET",
-      "NO_TRACKED_STATE_PROMOTION"
+      "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
   },
@@ -3134,10 +3134,11 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000108985",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
-      "STATE_HELD"
+      "FALLING_PREDICATE_NOT_MET",
+      "NO_TRACKED_STATE_PROMOTION"
     ],
     "state": "FALLING"
   },
@@ -3284,16 +3285,16 @@
     "state": "FALLING"
   },
   "0000276720": {
-    "changed_at": "2026-12-24T15:38:53.723618+00:00",
+    "changed_at": "2026-12-25T14:58:47.439173+00:00",
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000276720",
-    "last_evaluated_session": "2026-12-23",
-    "previous_state": "INSIDER_ACCUMULATION",
+    "last_evaluated_session": "2026-12-24",
+    "previous_state": "FALLING",
     "reason_codes": [
-      "NEW_52W_LOW_RESET"
+      "PROMOTED_TO_INSIDER_ACCUMULATION"
     ],
-    "state": "FALLING"
+    "state": "INSIDER_ACCUMULATION"
   },
   "0000277135": {
     "issuer_cik": "0000277135",
@@ -3426,7 +3427,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000314489",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -3766,7 +3767,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000700565",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -3991,7 +3992,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000711669",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -4003,7 +4004,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000712534",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -4077,7 +4078,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000714395",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -4122,7 +4123,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000717538",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -4146,7 +4147,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000717806",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -4154,10 +4155,11 @@
     "state": "FALLING"
   },
   "0000718332": {
+    "changed_at": null,
     "established": false,
     "failed_evaluations": 0,
     "issuer_cik": "0000718332",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -4170,7 +4172,7 @@
     "established": false,
     "failed_evaluations": 0,
     "issuer_cik": "0000718413",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -4265,7 +4267,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000720672",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -4277,7 +4279,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000720858",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -4298,7 +4300,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000721994",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -4322,7 +4324,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000723188",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -4361,7 +4363,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000723646",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -4400,7 +4402,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000725363",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -4542,7 +4544,7 @@
     "established": false,
     "failed_evaluations": 0,
     "issuer_cik": "0000731653",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -4639,7 +4641,7 @@
     "established": false,
     "failed_evaluations": 0,
     "issuer_cik": "0000740806",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -4676,7 +4678,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000744825",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -4764,6 +4766,10 @@
     "previous_state": "FALLING",
     "reason_codes": [
       "MISSING_CLUSTER",
+      "MISSING_CONVICTION",
+      "MISSING_COST_BASIS_RECLAIM",
+      "MISSING_NET_BUYING_ABSENCE_SALES",
+      "MISSING_OPPORTUNISTIC",
       "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
@@ -4916,7 +4922,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000764038",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -4928,7 +4934,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000764065",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -5039,7 +5045,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000766792",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "CONFIRMED_TURN",
     "reason_codes": [
       "STATE_HELD"
@@ -5361,7 +5367,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000792966",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -5445,7 +5451,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000796505",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -5457,7 +5463,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000796534",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -5556,7 +5562,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000800457",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -5568,7 +5574,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000803164",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -5678,7 +5684,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000811589",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -5787,16 +5793,16 @@
     "state": "FALLING"
   },
   "0000820318": {
-    "changed_at": "2026-12-24T15:38:53.723618+00:00",
+    "changed_at": "2026-12-25T14:58:47.439173+00:00",
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000820318",
-    "last_evaluated_session": "2026-12-23",
-    "previous_state": "BASE_FORMING",
+    "last_evaluated_session": "2026-12-24",
+    "previous_state": "EARLY_TURN",
     "reason_codes": [
-      "PROMOTED_TO_EARLY_TURN"
+      "PROMOTED_TO_CONFIRMED_TURN"
     ],
-    "state": "EARLY_TURN"
+    "state": "CONFIRMED_TURN"
   },
   "0000821002": {
     "changed_at": null,
@@ -5941,7 +5947,7 @@
     "last_evaluated_session": "2026-12-23",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
-      "STATE_HELD"
+      "STALE_DATA_HOLD"
     ],
     "state": "INSIDER_ACCUMULATION"
   },
@@ -5962,7 +5968,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000827054",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -6106,7 +6112,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000838875",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -6205,7 +6211,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000846913",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -6260,7 +6266,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000850429",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -6359,7 +6365,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000857855",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -6462,7 +6468,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000862831",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -6553,7 +6559,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000868671",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -6866,7 +6872,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000879635",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -6993,7 +6999,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000883237",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -7238,7 +7244,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000887396",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -7332,7 +7338,7 @@
     "last_evaluated_session": "2026-12-23",
     "previous_state": "EARLY_TURN",
     "reason_codes": [
-      "STATE_HELD"
+      "STALE_DATA_HOLD"
     ],
     "state": "EARLY_TURN"
   },
@@ -7375,12 +7381,12 @@
   "0000891532": {
     "changed_at": "2026-12-23T15:07:43.268187+00:00",
     "established": true,
-    "failed_evaluations": 1,
+    "failed_evaluations": 0,
     "issuer_cik": "0000891532",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "BASE_FORMING",
     "reason_codes": [
-      "DOWNGRADE_PENDING"
+      "STATE_HELD"
     ],
     "state": "BASE_FORMING"
   },
@@ -7405,8 +7411,7 @@
     "last_evaluated_session": "2026-12-23",
     "previous_state": "FALLING",
     "reason_codes": [
-      "FALLING_PREDICATE_NOT_MET",
-      "NO_TRACKED_STATE_PROMOTION"
+      "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
   },
@@ -7490,10 +7495,10 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000896156",
-    "last_evaluated_session": "2026-12-23",
-    "previous_state": "FALLING",
+    "last_evaluated_session": "2026-12-24",
+    "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
-      "PROMOTED_TO_INSIDER_ACCUMULATION"
+      "STATE_HELD"
     ],
     "state": "INSIDER_ACCUMULATION"
   },
@@ -7560,7 +7565,7 @@
     "last_evaluated_session": "2026-12-23",
     "previous_state": "CONFIRMED_TURN",
     "reason_codes": [
-      "STATE_HELD"
+      "STALE_DATA_HOLD"
     ],
     "state": "CONFIRMED_TURN"
   },
@@ -7642,7 +7647,7 @@
     "established": false,
     "failed_evaluations": 0,
     "issuer_cik": "0000900075",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -7713,7 +7718,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000906465",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -7896,7 +7901,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000912595",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -7963,7 +7968,7 @@
     "last_evaluated_session": "2026-12-23",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
-      "STATE_HELD"
+      "STALE_DATA_HOLD"
     ],
     "state": "INSIDER_ACCUMULATION"
   },
@@ -8009,7 +8014,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000915779",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -8183,7 +8188,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000921557",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -8228,7 +8233,7 @@
     "established": false,
     "failed_evaluations": 0,
     "issuer_cik": "0000924719",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -8241,7 +8246,7 @@
     "established": false,
     "failed_evaluations": 0,
     "issuer_cik": "0000924805",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -8290,7 +8295,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000926423",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -8404,7 +8409,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000932781",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -8425,7 +8430,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000933972",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -8631,7 +8636,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000946563",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -8656,7 +8661,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000946644",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -8669,7 +8674,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0000948320",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -8725,7 +8730,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001000228",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -8865,6 +8870,15 @@
     ],
     "state": "FALLING"
   },
+  "0001004434": {
+    "issuer_cik": "0001004434",
+    "previous_state": "FALLING",
+    "reason_codes": [
+      "MISSING_CLUSTER",
+      "STALE_DATA_HOLD"
+    ],
+    "state": "FALLING"
+  },
   "0001004702": {
     "issuer_cik": "0001004702",
     "previous_state": "FALLING",
@@ -8953,7 +8967,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001006655",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -8989,7 +9003,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001009891",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -9028,7 +9042,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001013272",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -9102,8 +9116,8 @@
     "last_evaluated_session": "2026-12-23",
     "previous_state": "FALLING",
     "reason_codes": [
-      "FALLING_PREDICATE_NOT_MET",
-      "NO_TRACKED_STATE_PROMOTION"
+      "MISSING_CLUSTER",
+      "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
   },
@@ -9136,7 +9150,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001015739",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -9266,10 +9280,11 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001021860",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
-      "STATE_HELD"
+      "FALLING_PREDICATE_NOT_MET",
+      "NO_TRACKED_STATE_PROMOTION"
     ],
     "state": "FALLING"
   },
@@ -9529,7 +9544,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001035092",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -9650,7 +9665,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001038773",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -9777,7 +9792,7 @@
     "established": false,
     "failed_evaluations": 0,
     "issuer_cik": "0001041368",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -9838,7 +9853,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001042729",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -9883,7 +9898,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001043219",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -10035,7 +10050,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001047862",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -10308,7 +10323,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001056943",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -10518,7 +10533,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001069530",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -10530,7 +10545,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001069533",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -10625,7 +10640,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001071236",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -10673,7 +10688,7 @@
     "last_evaluated_session": "2026-12-23",
     "previous_state": "FALLING",
     "reason_codes": [
-      "STATE_HELD"
+      "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
   },
@@ -10842,7 +10857,7 @@
     "established": false,
     "failed_evaluations": 0,
     "issuer_cik": "0001084991",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -10855,7 +10870,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001085243",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -10989,7 +11004,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001093672",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -11001,7 +11016,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001093691",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -11221,7 +11236,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001108134",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -11335,7 +11350,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001113809",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -11356,7 +11371,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001114925",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -11438,8 +11453,8 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001120970",
-    "last_evaluated_session": "2026-12-23",
-    "previous_state": "INSIDER_ACCUMULATION",
+    "last_evaluated_session": "2026-12-24",
+    "previous_state": "FALLING",
     "reason_codes": [
       "NEW_52W_LOW_RESET"
     ],
@@ -11596,10 +11611,10 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001129928",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
-      "NEW_52W_LOW_RESET"
+      "STATE_HELD"
     ],
     "state": "FALLING"
   },
@@ -11632,7 +11647,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001130713",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -11705,7 +11720,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001138723",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -11745,7 +11760,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001141688",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -11781,7 +11796,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001144879",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -11840,7 +11855,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001156041",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -11856,6 +11871,9 @@
     "previous_state": "FALLING",
     "reason_codes": [
       "MISSING_CLUSTER",
+      "MISSING_CONVICTION",
+      "MISSING_COST_BASIS_RECLAIM",
+      "MISSING_OPPORTUNISTIC",
       "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
@@ -11973,7 +11991,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001161728",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -12023,7 +12041,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001163370",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -12296,11 +12314,14 @@
     "state": "FALLING"
   },
   "0001187953": {
+    "changed_at": null,
+    "established": true,
+    "failed_evaluations": 0,
     "issuer_cik": "0001187953",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
-      "MISSING_PIT_TICKER_OR_MARKET_CONTEXT",
-      "STALE_DATA_HOLD"
+      "STATE_HELD"
     ],
     "state": "FALLING"
   },
@@ -12321,7 +12342,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001196298",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -12442,7 +12463,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001227500",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -12571,7 +12592,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001258602",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -12862,7 +12883,7 @@
     "last_evaluated_session": "2026-12-23",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
-      "STATE_HELD"
+      "STALE_DATA_HOLD"
     ],
     "state": "INSIDER_ACCUMULATION"
   },
@@ -12969,16 +12990,16 @@
     "state": "FALLING"
   },
   "0001288847": {
-    "changed_at": "2026-12-23T15:07:43.268187+00:00",
+    "changed_at": "2026-12-25T14:58:47.439173+00:00",
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001288847",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
-      "STATE_HELD"
+      "PROMOTED_TO_BASE_FORMING"
     ],
-    "state": "INSIDER_ACCUMULATION"
+    "state": "BASE_FORMING"
   },
   "0001289308": {
     "issuer_cik": "0001289308",
@@ -13197,7 +13218,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001306830",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -13252,7 +13273,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001309402",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -13321,12 +13342,12 @@
   "0001315399": {
     "changed_at": "2026-12-16T03:50:09.500432+00:00",
     "established": true,
-    "failed_evaluations": 0,
+    "failed_evaluations": 1,
     "issuer_cik": "0001315399",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
-      "STATE_HELD"
+      "DOWNGRADE_PENDING"
     ],
     "state": "INSIDER_ACCUMULATION"
   },
@@ -13482,7 +13503,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001325670",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -13497,7 +13518,7 @@
     "last_evaluated_session": "2026-12-23",
     "previous_state": "EARLY_TURN",
     "reason_codes": [
-      "PROMOTED_TO_CONFIRMED_TURN"
+      "STALE_DATA_HOLD"
     ],
     "state": "CONFIRMED_TURN"
   },
@@ -13542,7 +13563,7 @@
     "last_evaluated_session": "2026-12-23",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
-      "STATE_HELD"
+      "STALE_DATA_HOLD"
     ],
     "state": "INSIDER_ACCUMULATION"
   },
@@ -13682,7 +13703,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001332349",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "CONFIRMED_TURN",
     "reason_codes": [
       "STATE_HELD"
@@ -13739,7 +13760,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001334933",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -13790,7 +13811,7 @@
     "established": false,
     "failed_evaluations": 0,
     "issuer_cik": "0001337013",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -13820,26 +13841,27 @@
     "state": "FALLING"
   },
   "0001339005": {
-    "changed_at": "2026-12-24T15:38:53.723618+00:00",
+    "changed_at": "2026-12-25T14:58:47.439173+00:00",
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001339005",
-    "last_evaluated_session": "2026-12-23",
-    "previous_state": "FALLING",
+    "last_evaluated_session": "2026-12-24",
+    "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
-      "PROMOTED_TO_INSIDER_ACCUMULATION"
+      "NEW_52W_LOW_RESET"
     ],
-    "state": "INSIDER_ACCUMULATION"
+    "state": "FALLING"
   },
   "0001339970": {
     "changed_at": null,
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001339970",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
-      "STATE_HELD"
+      "FALLING_PREDICATE_NOT_MET",
+      "NO_TRACKED_STATE_PROMOTION"
     ],
     "state": "FALLING"
   },
@@ -13936,7 +13958,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001350102",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -13957,7 +13979,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001350653",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -14026,7 +14048,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001356093",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "NEW_52W_LOW_RESET"
@@ -14062,10 +14084,10 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001357971",
-    "last_evaluated_session": "2026-12-23",
-    "previous_state": "FALLING",
+    "last_evaluated_session": "2026-12-24",
+    "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
-      "PROMOTED_TO_INSIDER_ACCUMULATION"
+      "STATE_HELD"
     ],
     "state": "INSIDER_ACCUMULATION"
   },
@@ -14134,7 +14156,7 @@
     "established": false,
     "failed_evaluations": 0,
     "issuer_cik": "0001362190",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -14156,7 +14178,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001364250",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -14223,7 +14245,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001368265",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -14424,7 +14446,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001381197",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -14437,7 +14459,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001381668",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -14470,7 +14492,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001384195",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -14528,7 +14550,7 @@
     "established": false,
     "failed_evaluations": 0,
     "issuer_cik": "0001392380",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -14920,7 +14942,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001411690",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -14966,7 +14988,7 @@
     "established": false,
     "failed_evaluations": 0,
     "issuer_cik": "0001418135",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -15119,7 +15141,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001425287",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -15197,7 +15219,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001431567",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -15205,16 +15227,16 @@
     "state": "FALLING"
   },
   "0001433607": {
-    "changed_at": "2026-12-19T13:54:32.136221+00:00",
+    "changed_at": "2026-12-25T14:58:47.439173+00:00",
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001433607",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
-      "NEW_52W_LOW_RESET"
+      "PROMOTED_TO_INSIDER_ACCUMULATION"
     ],
-    "state": "FALLING"
+    "state": "INSIDER_ACCUMULATION"
   },
   "0001433642": {
     "issuer_cik": "0001433642",
@@ -15304,7 +15326,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001436425",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -15517,7 +15539,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001446159",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -15752,7 +15774,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001468929",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -15881,7 +15903,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001476034",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -15986,7 +16008,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001479681",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -16034,7 +16056,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001484612",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -16386,7 +16408,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001503274",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -16547,7 +16569,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001509261",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -16690,7 +16712,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001517022",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -16717,7 +16739,7 @@
     "last_evaluated_session": "2026-12-23",
     "previous_state": "EARLY_TURN",
     "reason_codes": [
-      "PROMOTED_TO_CONFIRMED_TURN"
+      "STALE_DATA_HOLD"
     ],
     "state": "CONFIRMED_TURN"
   },
@@ -16819,7 +16841,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001520006",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -16831,7 +16853,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001520358",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -16888,7 +16910,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001526113",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -16954,7 +16976,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001528115",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -16969,7 +16991,7 @@
     "last_evaluated_session": "2026-12-23",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
-      "STATE_HELD"
+      "STALE_DATA_HOLD"
     ],
     "state": "INSIDER_ACCUMULATION"
   },
@@ -17165,23 +17187,23 @@
     "state": "FALLING"
   },
   "0001533040": {
-    "changed_at": "2026-12-19T13:54:32.136221+00:00",
+    "changed_at": "2026-12-25T14:58:47.439173+00:00",
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001533040",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
-      "NEW_52W_LOW_RESET"
+      "PROMOTED_TO_INSIDER_ACCUMULATION"
     ],
-    "state": "FALLING"
+    "state": "INSIDER_ACCUMULATION"
   },
   "0001533615": {
     "changed_at": null,
     "established": false,
     "failed_evaluations": 0,
     "issuer_cik": "0001533615",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -17203,10 +17225,10 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001533998",
-    "last_evaluated_session": "2026-12-23",
-    "previous_state": "BASE_FORMING",
+    "last_evaluated_session": "2026-12-24",
+    "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
-      "DOWNGRADED_TO_INSIDER_ACCUMULATION"
+      "STATE_HELD"
     ],
     "state": "INSIDER_ACCUMULATION"
   },
@@ -17237,7 +17259,7 @@
     "established": false,
     "failed_evaluations": 0,
     "issuer_cik": "0001534154",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -17334,7 +17356,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001537435",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -17380,7 +17402,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001539638",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -17439,7 +17461,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001544227",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -17505,7 +17527,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001550913",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -17912,7 +17934,7 @@
     "established": false,
     "failed_evaluations": 0,
     "issuer_cik": "0001574085",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -17961,7 +17983,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001575965",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -18031,7 +18053,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001577670",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -18122,7 +18144,7 @@
     "last_evaluated_session": "2026-12-23",
     "previous_state": "FALLING",
     "reason_codes": [
-      "NEW_52W_LOW_RESET"
+      "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
   },
@@ -18197,7 +18219,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001582961",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -18312,7 +18334,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001589061",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -18634,12 +18656,12 @@
   "0001602658": {
     "changed_at": "2026-12-18T14:42:52.089002+00:00",
     "established": true,
-    "failed_evaluations": 0,
+    "failed_evaluations": 1,
     "issuer_cik": "0001602658",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
-      "STATE_HELD"
+      "DOWNGRADE_PENDING"
     ],
     "state": "INSIDER_ACCUMULATION"
   },
@@ -18660,7 +18682,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001603454",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -18717,10 +18739,10 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001604868",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
-      "NEW_52W_LOW_RESET"
+      "STATE_HELD"
     ],
     "state": "FALLING"
   },
@@ -19138,7 +19160,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001627282",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -19278,16 +19300,16 @@
     "state": "FALLING"
   },
   "0001635077": {
-    "changed_at": "2026-11-24T19:43:06.590614+00:00",
+    "changed_at": "2026-12-25T14:58:47.439173+00:00",
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001635077",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
-      "STATE_HELD"
+      "PROMOTED_TO_BASE_FORMING"
     ],
-    "state": "INSIDER_ACCUMULATION"
+    "state": "BASE_FORMING"
   },
   "0001636222": {
     "issuer_cik": "0001636222",
@@ -19523,7 +19545,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001645460",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -19584,7 +19606,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001647639",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -19972,7 +19994,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001662684",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -20138,7 +20160,7 @@
     "established": false,
     "failed_evaluations": 0,
     "issuer_cik": "0001673358",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -20254,7 +20276,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001676163",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -20381,7 +20403,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001680873",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -20450,7 +20472,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001687187",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -20560,7 +20582,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001691421",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -20606,10 +20628,10 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001692415",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
-      "STATE_HELD"
+      "NEW_52W_LOW_RESET"
     ],
     "state": "FALLING"
   },
@@ -20660,7 +20682,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001695295",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -20728,7 +20750,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001699039",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -20790,7 +20812,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001701478",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -20814,7 +20836,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001701758",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -20826,7 +20848,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001702750",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -20952,16 +20974,16 @@
     "state": "FALLING"
   },
   "0001708035": {
-    "changed_at": "2026-11-24T19:43:06.590614+00:00",
+    "changed_at": "2026-12-25T14:58:47.439173+00:00",
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001708035",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
-      "STATE_HELD"
+      "PROMOTED_TO_BASE_FORMING"
     ],
-    "state": "INSIDER_ACCUMULATION"
+    "state": "BASE_FORMING"
   },
   "0001708055": {
     "changed_at": null,
@@ -20993,7 +21015,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001708599",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -21067,7 +21089,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001710482",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -21216,7 +21238,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001718939",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -21228,7 +21250,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001719406",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -21629,16 +21651,16 @@
     "state": "FALLING"
   },
   "0001746109": {
-    "changed_at": "2026-12-17T14:34:04.159450+00:00",
+    "changed_at": "2026-12-25T14:58:47.439173+00:00",
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001746109",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
-      "NEW_52W_LOW_RESET"
+      "PROMOTED_TO_INSIDER_ACCUMULATION"
     ],
-    "state": "FALLING"
+    "state": "INSIDER_ACCUMULATION"
   },
   "0001746129": {
     "issuer_cik": "0001746129",
@@ -21798,7 +21820,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001755953",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -22020,7 +22042,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001766478",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -22190,7 +22212,7 @@
     "last_evaluated_session": "2026-12-23",
     "previous_state": "FALLING",
     "reason_codes": [
-      "STATE_HELD"
+      "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
   },
@@ -22313,7 +22335,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001781730",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -22355,7 +22377,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001783879",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -22367,7 +22389,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001784570",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -22392,7 +22414,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001786248",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -22657,16 +22679,16 @@
     "state": "INSIDER_ACCUMULATION"
   },
   "0001795091": {
-    "changed_at": "2026-12-23T15:07:43.268187+00:00",
+    "changed_at": "2026-12-25T14:58:47.439173+00:00",
     "established": true,
-    "failed_evaluations": 1,
+    "failed_evaluations": 0,
     "issuer_cik": "0001795091",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "EARLY_TURN",
     "reason_codes": [
-      "DOWNGRADE_PENDING"
+      "DOWNGRADED_TO_BASE_FORMING"
     ],
-    "state": "EARLY_TURN"
+    "state": "BASE_FORMING"
   },
   "0001795586": {
     "issuer_cik": "0001795586",
@@ -22744,7 +22766,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001799788",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -22848,16 +22870,16 @@
     "state": "FALLING"
   },
   "0001803696": {
-    "changed_at": null,
+    "changed_at": "2026-12-25T14:58:47.439173+00:00",
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001803696",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
-      "STATE_HELD"
+      "PROMOTED_TO_BASE_FORMING"
     ],
-    "state": "INSIDER_ACCUMULATION"
+    "state": "BASE_FORMING"
   },
   "0001803914": {
     "issuer_cik": "0001803914",
@@ -23021,7 +23043,7 @@
     "established": false,
     "failed_evaluations": 0,
     "issuer_cik": "0001808997",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -23119,7 +23141,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001811074",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -23173,7 +23195,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001812447",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -23264,7 +23286,7 @@
     "established": false,
     "failed_evaluations": 0,
     "issuer_cik": "0001816431",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -23728,10 +23750,10 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001826667",
-    "last_evaluated_session": "2026-12-23",
-    "previous_state": "FALLING",
+    "last_evaluated_session": "2026-12-24",
+    "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
-      "PROMOTED_TO_INSIDER_ACCUMULATION"
+      "STATE_HELD"
     ],
     "state": "INSIDER_ACCUMULATION"
   },
@@ -23740,7 +23762,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001826681",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -23893,7 +23915,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001829311",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -23914,7 +23936,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001829802",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -24002,7 +24024,7 @@
     "last_evaluated_session": "2026-12-23",
     "previous_state": "FALLING",
     "reason_codes": [
-      "NEW_52W_LOW_RESET"
+      "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
   },
@@ -24245,7 +24267,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001838406",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -24368,7 +24390,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001841330",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -24380,7 +24402,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001841387",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -24392,7 +24414,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001841666",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -24400,16 +24422,16 @@
     "state": "FALLING"
   },
   "0001841761": {
-    "changed_at": "2026-12-17T14:34:04.159450+00:00",
+    "changed_at": "2026-12-25T14:58:47.439173+00:00",
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001841761",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
-      "STATE_HELD"
+      "NEW_52W_LOW_RESET"
     ],
-    "state": "INSIDER_ACCUMULATION"
+    "state": "FALLING"
   },
   "0001841925": {
     "changed_at": null,
@@ -24443,8 +24465,7 @@
     "last_evaluated_session": "2026-12-23",
     "previous_state": "FALLING",
     "reason_codes": [
-      "FALLING_PREDICATE_NOT_MET",
-      "NO_TRACKED_STATE_PROMOTION"
+      "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
   },
@@ -24465,7 +24486,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001842556",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -24654,7 +24675,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001850270",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -24750,8 +24771,7 @@
     "last_evaluated_session": "2026-12-23",
     "previous_state": "FALLING",
     "reason_codes": [
-      "FALLING_PREDICATE_NOT_MET",
-      "NO_TRACKED_STATE_PROMOTION"
+      "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
   },
@@ -24819,7 +24839,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001855447",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -25053,7 +25073,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001861657",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -25123,7 +25143,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001866175",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -25298,16 +25318,16 @@
     "state": "INSIDER_ACCUMULATION"
   },
   "0001873951": {
-    "changed_at": "2026-12-24T15:38:53.723618+00:00",
+    "changed_at": "2026-12-25T14:58:47.439173+00:00",
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001873951",
-    "last_evaluated_session": "2026-12-23",
-    "previous_state": "FALLING",
+    "last_evaluated_session": "2026-12-24",
+    "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
-      "PROMOTED_TO_INSIDER_ACCUMULATION"
+      "PROMOTED_TO_BASE_FORMING"
     ],
-    "state": "INSIDER_ACCUMULATION"
+    "state": "BASE_FORMING"
   },
   "0001874178": {
     "issuer_cik": "0001874178",
@@ -25376,23 +25396,23 @@
     "state": "FALLING"
   },
   "0001878313": {
-    "changed_at": "2026-10-01T22:54:59.159399+00:00",
+    "changed_at": "2026-12-25T14:58:47.439173+00:00",
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001878313",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
-      "STATE_HELD"
+      "PROMOTED_TO_BASE_FORMING"
     ],
-    "state": "INSIDER_ACCUMULATION"
+    "state": "BASE_FORMING"
   },
   "0001879016": {
     "changed_at": "2026-12-23T15:07:43.268187+00:00",
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001879016",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -25469,7 +25489,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001884516",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "BASE_FORMING",
     "reason_codes": [
       "STATE_HELD"
@@ -25572,7 +25592,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001892492",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -25641,12 +25661,14 @@
     "issuer_cik": "0001898795",
     "previous_state": "FALLING",
     "reason_codes": [
+      "MISSING_BASE",
       "MISSING_CLUSTER",
       "MISSING_CONVICTION",
       "MISSING_COST_BASIS_RECLAIM",
       "MISSING_MANSFIELD_MARKET",
       "MISSING_MANSFIELD_SECTOR",
       "MISSING_OPPORTUNISTIC",
+      "MISSING_ORDINARY_RS",
       "MISSING_VOLUME",
       "STALE_DATA_HOLD"
     ],
@@ -25692,10 +25714,11 @@
     "state": "FALLING"
   },
   "0001902314": {
+    "changed_at": null,
     "established": false,
     "failed_evaluations": 0,
     "issuer_cik": "0001902314",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -25739,8 +25762,8 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001904286",
-    "last_evaluated_session": "2026-12-23",
-    "previous_state": "INSIDER_ACCUMULATION",
+    "last_evaluated_session": "2026-12-24",
+    "previous_state": "FALLING",
     "reason_codes": [
       "NEW_52W_LOW_RESET"
     ],
@@ -25776,7 +25799,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001913971",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -25872,7 +25895,7 @@
     "last_evaluated_session": "2026-12-23",
     "previous_state": "BASE_FORMING",
     "reason_codes": [
-      "NEW_52W_LOW_RESET"
+      "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
   },
@@ -26051,7 +26074,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001951276",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -26105,7 +26128,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001956955",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -26135,23 +26158,23 @@
     "state": "FALLING"
   },
   "0001958777": {
-    "changed_at": null,
+    "changed_at": "2026-12-25T14:58:47.439173+00:00",
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001958777",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
-      "NEW_52W_LOW_RESET"
+      "PROMOTED_TO_INSIDER_ACCUMULATION"
     ],
-    "state": "FALLING"
+    "state": "INSIDER_ACCUMULATION"
   },
   "0001962481": {
     "changed_at": null,
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001962481",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -26164,7 +26187,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001964333",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -26258,7 +26281,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001979330",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
@@ -26270,7 +26293,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001979414",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
       "STATE_HELD"
@@ -26378,7 +26401,7 @@
     "established": false,
     "failed_evaluations": 0,
     "issuer_cik": "0001991792",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -26400,7 +26423,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001993400",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -26422,7 +26445,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0001996810",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -26650,7 +26673,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0002012726",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -26868,6 +26891,7 @@
       "MISSING_CLUSTER",
       "MISSING_CONVICTION",
       "MISSING_COST_BASIS_RECLAIM",
+      "MISSING_NET_BUYING_ABSENCE_SALES",
       "MISSING_OPPORTUNISTIC",
       "STALE_DATA_HOLD"
     ],
@@ -27037,7 +27061,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0002041610",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -27115,7 +27139,7 @@
     "established": false,
     "failed_evaluations": 0,
     "issuer_cik": "0002047235",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -27124,16 +27148,16 @@
     "state": "FALLING"
   },
   "0002048951": {
-    "changed_at": "2026-12-24T15:38:53.723618+00:00",
+    "changed_at": "2026-12-25T14:58:47.439173+00:00",
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0002048951",
-    "last_evaluated_session": "2026-12-23",
-    "previous_state": "INSIDER_ACCUMULATION",
+    "last_evaluated_session": "2026-12-24",
+    "previous_state": "FALLING",
     "reason_codes": [
-      "NEW_52W_LOW_RESET"
+      "PROMOTED_TO_INSIDER_ACCUMULATION"
     ],
-    "state": "FALLING"
+    "state": "INSIDER_ACCUMULATION"
   },
   "0002049662": {
     "issuer_cik": "0002049662",
@@ -27238,7 +27262,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0002064124",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -27331,7 +27355,7 @@
     "established": false,
     "failed_evaluations": 0,
     "issuer_cik": "0002073153",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "FALLING_PREDICATE_NOT_MET",
@@ -27639,7 +27663,7 @@
     "last_evaluated_session": "2026-12-23",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
-      "STATE_HELD"
+      "STALE_DATA_HOLD"
     ],
     "state": "INSIDER_ACCUMULATION"
   },
@@ -27747,7 +27771,7 @@
     "established": true,
     "failed_evaluations": 0,
     "issuer_cik": "0002115119",
-    "last_evaluated_session": "2026-12-23",
+    "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
       "STATE_HELD"
