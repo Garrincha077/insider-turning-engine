@@ -3292,7 +3292,7 @@
     "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
-      "PROMOTED_TO_INSIDER_ACCUMULATION"
+      "STALE_DATA_HOLD"
     ],
     "state": "INSIDER_ACCUMULATION"
   },
@@ -5800,7 +5800,7 @@
     "last_evaluated_session": "2026-12-24",
     "previous_state": "EARLY_TURN",
     "reason_codes": [
-      "PROMOTED_TO_CONFIRMED_TURN"
+      "STALE_DATA_HOLD"
     ],
     "state": "CONFIRMED_TURN"
   },
@@ -11456,7 +11456,7 @@
     "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
-      "NEW_52W_LOW_RESET"
+      "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
   },
@@ -18222,7 +18222,7 @@
     "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
-      "STATE_HELD"
+      "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
   },
@@ -18742,7 +18742,7 @@
     "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
-      "STATE_HELD"
+      "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
   },
@@ -19548,7 +19548,7 @@
     "last_evaluated_session": "2026-12-24",
     "previous_state": "FALLING",
     "reason_codes": [
-      "STATE_HELD"
+      "STALE_DATA_HOLD"
     ],
     "state": "FALLING"
   },
@@ -23765,7 +23765,7 @@
     "last_evaluated_session": "2026-12-24",
     "previous_state": "INSIDER_ACCUMULATION",
     "reason_codes": [
-      "STATE_HELD"
+      "STALE_DATA_HOLD"
     ],
     "state": "INSIDER_ACCUMULATION"
   },
@@ -25492,7 +25492,7 @@
     "last_evaluated_session": "2026-12-24",
     "previous_state": "BASE_FORMING",
     "reason_codes": [
-      "STATE_HELD"
+      "STALE_DATA_HOLD"
     ],
     "state": "BASE_FORMING"
   },
