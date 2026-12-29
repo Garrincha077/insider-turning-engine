@@ -1,14 +1,14 @@
 {
-  "asOf": "2026-12-26T14:20:12.332676+00:00",
+  "asOf": "2026-12-29T16:34:43.935170+00:00",
   "canonicalCursorAdvanced": false,
-  "lastObservedSecDay": "2026-12-23",
+  "lastObservedSecDay": "2026-12-28",
   "researchSnapshot": {
-    "runId": "run_research_20261226T140737Z",
-    "sha256": "1f169ba2ee5a4ae10fd1f5ec8a0963a47b1feccce52f6255d72d8d1f5163a488",
+    "runId": "run_research_20261229T154442Z",
+    "sha256": "0ad6869b9c32c9429065bb01d433335ad47bca2d88aae580b8b9c44c5d113d0f",
     "storageStatus": "VERIFIED",
-    "tag": "research-day-v2-2026-12-26-1f169ba2ee5a4ae10fd1f5ec8a0963a47b1feccce52f6255d72d8d1f5163a488",
-    "url": "https://github.com/Garrincha077/insider-turning-engine/releases/tag/research-day-v2-2026-12-26-1f169ba2ee5a4ae10fd1f5ec8a0963a47b1feccce52f6255d72d8d1f5163a488"
+    "tag": "research-day-v2-2026-12-29-0ad6869b9c32c9429065bb01d433335ad47bca2d88aae580b8b9c44c5d113d0f",
+    "url": "https://github.com/Garrincha077/insider-turning-engine/releases/tag/research-day-v2-2026-12-29-0ad6869b9c32c9429065bb01d433335ad47bca2d88aae580b8b9c44c5d113d0f"
   },
-  "runId": "run_research_20261226T140737Z",
+  "runId": "run_research_20261229T154442Z",
   "schemaVersion": "2.0.0"
 }
